@@ -37,3 +37,4 @@ use the editor.
 - Post-processing and shadows run only on the "high" quality setting, to keep low-end phones playable.
 - tsconfig has `noUncheckedIndexedAccess`, `noPropertyAccessFromIndexSignature` and `exactOptionalPropertyTypes` off: game math indexes typed arrays everywhere and the checks added noise, not safety.
 - The save key stays `dust-rally-save-v1` after the rename so existing progress survives.
+- Android debug packaging lives in `android-apk/` and wraps the published HTTPS game in a hardware-accelerated WebView; keep packaging output and signing keys outside the repository so the web app and private keys stay separate.
